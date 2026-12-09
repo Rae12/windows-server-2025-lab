@@ -38,8 +38,6 @@ PROGRESS ...... Lab 12
 
 C:\SYSADMIN> _
 ```
-
-
 </div>
 
 ---
