@@ -19,7 +19,6 @@ C:\SYSADMIN> boot portfolio.exe
      READY. _
 ```
 
-*Old-school aesthetics. Modern infrastructure skills.*
 
 </div>
 
