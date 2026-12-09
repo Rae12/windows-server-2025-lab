@@ -11,8 +11,7 @@
 ![WinLab](https://img.shields.io/badge/Environment-WinLab-C0C0C0?style=for-the-badge&labelColor=404040)
 ![Status](https://img.shields.io/badge/Status-In_Progress-008000?style=for-the-badge)
 
-</div>
-<div align="center">
+
 ```diff
 Microsoft(R) Systems Administrator
 Version 2025.12.09
