@@ -1,6 +1,6 @@
 <p align="center">
   <img src="./assets/retro-banner.png"
-       alt="SYSADMIN.EXE"
+       alt="SYSADMIN.md"
        width="650">
 </p>
 
