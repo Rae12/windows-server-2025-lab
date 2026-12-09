@@ -1,4 +1,8 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/retro-banner.png"
+       alt="SYSADMIN.EXE"
+       width="650">
+</p>
 
 # 💾 SYSADMIN.EXE
 ### `WINDOWS SERVER 2025 // LAB PORTFOLIO`
@@ -17,7 +21,7 @@ C:\SYSADMIN> boot portfolio.exe
      READY. _
 ```
 
-*Old-school aesthetics. Modern infrastructure skills.*
+
 
 </div>
 
