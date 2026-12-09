@@ -11,16 +11,30 @@
 ![WinLab](https://img.shields.io/badge/Environment-WinLab-C0C0C0?style=for-the-badge&labelColor=404040)
 ![Status](https://img.shields.io/badge/Status-In_Progress-008000?style=for-the-badge)
 
-  C:\SYSADMIN> portfolio.exe
+```diff
+==========================================
+       SYSADMIN.EXE | SYSTEM BIOS
+==========================================
 
-  Initializing Windows Server 2025...
+C:\SYSADMIN> portfolio.exe
 
+OS ............ Windows Server 2025
+HOST .......... DC01
+DOMAIN ........ contoso.local
+ENVIRONMENT ... WinLab
+PROGRESS ...... Lab 12
+
++ [OK] Server Administration
 + [OK] Active Directory
-+ [OK] Network Administration
-+ [OK] Server Management
++ [OK] Network Services
 + [OK] Troubleshooting
 
-  SYSTEM READY_
+==========================================
+  SYSTEM ONLINE | TRAINING IN PROGRESS
+==========================================
+
+C:\SYSADMIN> _
+```
 
 
 </div>
