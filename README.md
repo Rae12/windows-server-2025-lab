@@ -11,12 +11,17 @@
 ![WinLab](https://img.shields.io/badge/Environment-WinLab-C0C0C0?style=for-the-badge&labelColor=404040)
 ![Status](https://img.shields.io/badge/Status-In_Progress-008000?style=for-the-badge)
 
-```text
-C:\SYSADMIN> boot portfolio.exe
-[OK] Windows Server 2025 lab environment
-[OK] Infrastructure administration practice
-[OK] Troubleshooting mode enabled
-     READY. _
+```diff
+  C:\SYSADMIN> portfolio.exe
+
+  Initializing Windows Server 2025...
+
++ [OK] Active Directory
++ [OK] Network Administration
++ [OK] Server Management
++ [OK] Troubleshooting
+
+  SYSTEM READY_
 ```
 
 
