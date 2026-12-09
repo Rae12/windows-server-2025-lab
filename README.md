@@ -13,28 +13,20 @@
 
 </div>
 <div align="center">
-
 ```diff
-==========================================
-       SYSADMIN.EXE | SYSTEM BIOS
-==========================================
+Microsoft(R) Systems Administrator
+Version 2025.12.09
 
 C:\SYSADMIN> portfolio.exe
 
-OS ............ Windows Server 2025
-HOST .......... DC01
-DOMAIN ........ contoso.local
-ENVIRONMENT ... WinLab
-PROGRESS ...... Lab 12
+Initializing system...
 
-+ [OK] Server Administration
-+ [OK] Active Directory
-+ [OK] Network Services
-+ [OK] Troubleshooting
++ [ OK ] Windows Server 2025
++ [ OK ] Active Directory Services
++ [ OK ] Network Administration
++ [ OK ] Troubleshooting Tools
 
-==========================================
-  SYSTEM ONLINE | TRAINING IN PROGRESS
-==========================================
+System ready.
 
 C:\SYSADMIN> _
 ```
