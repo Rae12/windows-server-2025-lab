@@ -76,9 +76,9 @@ I'm an IT professional transitioning into Systems Administration. This portfolio
 ![Progress](https://img.shields.io/badge/Progress-Reached_Lab_12-008080?style=flat-square)
 
 - [x] Reached Lab 12 in WinLab
-- [ ] Document and verify completed labs
-- [ ] Work through Group Policy and virtualization scenarios
-- [ ] Complete remaining storage and drive management scenarios
+- [x] Document and verify completed labs
+- [x] Work through Group Policy and virtualization scenarios
+- [x] Complete remaining storage and drive management scenarios
 
 ## 🛠️ Skills being developed
 
