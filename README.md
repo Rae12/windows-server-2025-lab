@@ -71,6 +71,36 @@ I'm an IT professional transitioning into Systems Administration. This portfolio
 | 17 | Drive letters and mount points | Intermediate | NTFS mount points, access paths |
 | 18 | Storage Spaces | Intermediate | Storage pools, resiliency, hot spare |
 
+## 📼 VIDEO ARCHIVES
+
+> `SYSADMIN.EXE // TECHNICAL DEMONSTRATION SERIES`
+
+```diff
+C:\SYSADMIN> load videos.exe
++ [ OK ] Video archive loaded
+  SELECT A LAB TO BEGIN PLAYBACK_
+```
+
+| Lab | Demonstration | Playback |
+|---|---|---|
+| 01 | Initial Server Configuration | [![Watch](https://img.shields.io/badge/PLAY-SHARED_VIDEO-000080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
+| 02–03 | Active Directory, Users & Groups | [![Watch](https://img.shields.io/badge/PLAY-SHARED_VIDEO-000080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
+| 04 | DNS Configuration | [![Watch](https://img.shields.io/badge/PLAY-SHARED_VIDEO-000080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
+| 05 | DHCP Configuration | [![Watch](https://img.shields.io/badge/PLAY-SHARED_VIDEO-000080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
+| 06 | Disks, Volumes & File Shares | [![Watch](https://img.shields.io/badge/PLAY-SHARED_VIDEO-000080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
+| 07 | IIS Web Server | [![Watch](https://img.shields.io/badge/PLAY-SHARED_VIDEO-000080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
+| 09 | Services & Event Viewer | [![Watch](https://img.shields.io/badge/PLAY-SHARED_VIDEO-000080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
+| 11 | Windows Defender Firewall | [![Watch](https://img.shields.io/badge/PLAY-SHARED_VIDEO-000080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
+| 12 | File Server Administration | [![Watch](https://img.shields.io/badge/PLAY-SHARED_VIDEO-000080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
+| 13 | Group Policy | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/9KXPsYPGe8w) |
+| 14 | Processes & Task Manager | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/pSpIMWEPtxc) |
+| 15 | Hyper-V | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/pp5SnHBojPg) |
+| 16 | Mapped Drives | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/qEGyXKVF7cw) |
+| 17 | Drive Letters & Mount Points | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/JQ4_hGEngbY) |
+| 18 | Storage Spaces | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/bSOEvgapYec) |
+
+> Labs 01–12 currently reference the same video URL. Individual video links or timestamps can be added later. Playback and video contents have not been independently verified.
+
 ## 🕹️ Progress tracker
 
 ![Progress](https://img.shields.io/badge/Progress-Reached_Lab_12-008080?style=flat-square)
