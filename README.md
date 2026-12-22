@@ -103,9 +103,9 @@ C:\SYSADMIN> load videos.exe
 
 ## 🕹️ Progress tracker
 
-![Progress](https://img.shields.io/badge/Progress-Reached_Lab_12-008080?style=flat-square)
+![Progress](https://img.shields.io/badge/Progress-Reached_Lab_18-008080?style=flat-square)
 
-- [x] Reached Lab 12 in WinLab
+- [x] Reached Lab 18 in WinLab
 - [x] Document and verify completed labs
 - [x] Work through Group Policy and virtualization scenarios
 - [x] Complete remaining storage and drive management scenarios
