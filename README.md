@@ -83,15 +83,15 @@ C:\SYSADMIN> load videos.exe
 
 | Lab | Demonstration | Playback |
 |---|---|---|
-| 01 | Initial Server Configuration | [![Watch](https://img.shields.io/badge/PLAY-SHARED_VIDEO-000080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
-| 02–03 | Active Directory, Users & Groups | [![Watch](https://img.shields.io/badge/PLAY-SHARED_VIDEO-000080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
-| 04 | DNS Configuration | [![Watch](https://img.shields.io/badge/PLAY-SHARED_VIDEO-000080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
-| 05 | DHCP Configuration | [![Watch](https://img.shields.io/badge/PLAY-SHARED_VIDEO-000080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
-| 06 | Disks, Volumes & File Shares | [![Watch](https://img.shields.io/badge/PLAY-SHARED_VIDEO-000080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
-| 07 | IIS Web Server | [![Watch](https://img.shields.io/badge/PLAY-SHARED_VIDEO-000080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
-| 09 | Services & Event Viewer | [![Watch](https://img.shields.io/badge/PLAY-SHARED_VIDEO-000080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
-| 11 | Windows Defender Firewall | [![Watch](https://img.shields.io/badge/PLAY-SHARED_VIDEO-000080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
-| 12 | File Server Administration | [![Watch](https://img.shields.io/badge/PLAY-SHARED_VIDEO-000080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
+| 01 | Initial Server Configuration | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/vPAynYcMQx8) |
+| 02–03 | Active Directory, Users & Groups | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/aY2dg-FjdcA) |
+| 04 | DNS Configuration | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/rZlVcVsqUi0) |
+| 05 | DHCP Configuration | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/h_aW5NANtng) |
+| 06 | Disks, Volumes & File Shares | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/JSnrvZuFmHE) |
+| 07 | IIS Web Server | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/6GPHgHuxWhw) |
+| 09 | Services & Event Viewer | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/lO2NbRm71ps) |
+| 11 | Windows Defender Firewall | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/G3TagNZ3-4E) |
+| 12 | File Server Administration | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/8eOXwKqyN10) |
 | 13 | Group Policy | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/9KXPsYPGe8w) |
 | 14 | Processes & Task Manager | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/pSpIMWEPtxc) |
 | 15 | Hyper-V | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/pp5SnHBojPg) |
@@ -99,7 +99,7 @@ C:\SYSADMIN> load videos.exe
 | 17 | Drive Letters & Mount Points | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/JQ4_hGEngbY) |
 | 18 | Storage Spaces | [![Watch](https://img.shields.io/badge/PLAY-VIDEO-008080?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/bSOEvgapYec) |
 
-> Labs 01–12 currently reference the same video URL. Individual video links or timestamps can be added later. Playback and video contents have not been independently verified.
+
 
 ## 🕹️ Progress tracker
 
